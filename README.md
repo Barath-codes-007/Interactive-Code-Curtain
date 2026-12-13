@@ -77,3 +77,9 @@ GitHub: https://github.com/Barath-codes-007
 ---
 
 ⭐ If you enjoyed this project, consider giving it a star!
+
+---
+
+## License
+
+This project is licensed under the MIT License — see [LICENSE](./LICENSE).
